@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Fondo circular oscuro opcional con borde dorado sutil -->
+  <rect width="64" height="64" rx="14" fill="#09090b" />
+  <rect x="1.5" y="1.5" width="61" height="61" rx="12.5" stroke="#D4AF37" stroke-opacity="0.3" stroke-width="1.5" />
+
+  <!-- Silueta estilizada del Coliseo Romano en Oro Champagne -->
+  <g fill="#D4AF37">
+    <!-- Base del monumento -->
+    <path d="M10 50h44v3H10z" />
+    <path d="M12 47h40v2H12z" opacity="0.8" />
+
+    <!-- Nivel 1: Arcos inferiores de acceso -->
+    <path d="M14 45V36h3.5v9h2v-9h4v9h2v-9h4v9h2v-9h4v9h2v-9h4v9h2v-9h4v9h2v-9H50v9h2v-9.5c0-.8-.7-1.5-1.5-1.5h-37c-.8 0-1.5.7-1.5 1.5V45h2z" />
+    
+    <!-- Arcos tallados nivel 1 (Huecos) -->
+    <!-- Nivel 2: Segunda hilera de arcos de medio punto -->
+    <path d="M14 33V25h3.5v8h2v-8h4v8h2v-8h4v8h2v-8h4v8h2v-8h4v8h2v-8H47c.6 0 1 .4 1 1v7h2z" />
+
+    <!-- Nivel 3: Muro alto característico del Coliseo (más alto a la izquierda) -->
+    <path d="M14 23V14c0-.6.4-1 1-1h15c.6 0 1 .4 1 1v4h6c.6 0 1 .4 1 1v4h3v-2c0-.6.4-1 1-1h2v3h6v-1.5c0-.8-.7-1.5-1.5-1.5h-5.5v-2h-3v-3h-7v-3c0-.6-.4-1-1-1H14c-1.1 0-2 .9-2 2v13h2z" />
+
+    <!-- Ventanales superiores romanos -->
+    <rect x="16" y="16" width="2.5" height="4" rx="0.5" fill="#09090b" />
+    <rect x="21" y="16" width="2.5" height="4" rx="0.5" fill="#09090b" />
+    <rect x="26" y="16" width="2.5" height="4" rx="0.5" fill="#09090b" />
+
+    <!-- Arcos nivel 2 (ventanas) -->
+    <path d="M17.5 27.5a1.5 1.5 0 0 1 3 0v4.5h-3v-4.5z" fill="#09090b" />
+    <path d="M23.5 27.5a1.5 1.5 0 0 1 3 0v4.5h-3v-4.5z" fill="#09090b" />
+    <path d="M29.5 27.5a1.5 1.5 0 0 1 3 0v4.5h-3v-4.5z" fill="#09090b" />
+    <path d="M35.5 27.5a1.5 1.5 0 0 1 3 0v4.5h-3v-4.5z" fill="#09090b" />
+    <path d="M41.5 27.5a1.5 1.5 0 0 1 3 0v4.5h-3v-4.5z" fill="#09090b" />
+
+    <!-- Arcos nivel 1 (portales de medio punto) -->
+    <path d="M17.5 38.5a1.5 1.5 0 0 1 3 0v5.5h-3v-5.5z" fill="#09090b" />
+    <path d="M23.5 38.5a1.5 1.5 0 0 1 3 0v5.5h-3v-5.5z" fill="#09090b" />
+    <path d="M29.5 38.5a1.5 1.5 0 0 1 3 0v5.5h-3v-5.5z" fill="#09090b" />
+    <path d="M35.5 38.5a1.5 1.5 0 0 1 3 0v5.5h-3v-5.5z" fill="#09090b" />
+    <path d="M41.5 38.5a1.5 1.5 0 0 1 3 0v5.5h-3v-5.5z" fill="#09090b" />
+    <path d="M47.5 38.5a1.5 1.5 0 0 1 3 0v5.5h-3v-5.5z" fill="#09090b" />
+  </g>
+</svg>
