@@ -2,7 +2,7 @@ import axios from 'axios'
 
 // Instancia base de Axios
 const axiosClient = axios.create({
-  baseURL: import.meta.env.VITE_API_URL || '/api',
+  baseURL: '/api',
   headers: {
     'Content-Type': 'application/json',
     'Accept': 'application/json'
@@ -34,7 +34,7 @@ axiosClient.interceptors.response.use(
         message = 'Error interno en el servidor backend (500)'
       }
     } else if (error.request) {
-      message = 'No fue posible conectar con el backend (http://localhost:8080). Asegúrate de que esté iniciado.'
+      message = 'No fue posible conectar con la API. Comprueba tu conexión e inténtalo de nuevo.'
     }
 
     return Promise.reject(new Error(message))
